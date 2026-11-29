@@ -14,6 +14,14 @@ import plotly.express as px
 import plotly.graph_objects as go
 
 DB_PATH = "database/gym.sqlite3"
+
+# Fresh deploys ship no database: create schema and demo data once.
+if not os.path.exists(DB_PATH):
+    import subprocess
+    _c = sqlite3.connect(DB_PATH)
+    init_db(_c)
+    _c.close()
+    subprocess.run([sys.executable, "seed_data.py"], check=True)
 TZ = "Africa/Cairo"
 
 ASSETS = Path("assets")

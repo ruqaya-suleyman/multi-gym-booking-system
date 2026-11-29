@@ -212,19 +212,27 @@ cp .env.example .env
 ```env
 TELEGRAM_BOT_TOKEN=your_token_here
 WHATSAPP_VERIFY_TOKEN=your_token_here
-OPENAI_API_KEY=your_key_here
+GROQ_API_KEY=your_key_here
 DATABASE_URL=database/gym.sqlite3
 ```
 
-### 5. Run the system
+### 5. Seed the demo database
+```bash
+python seed_data.py
+```
+Creates a fresh demo database with sample gyms, members and bookings. Run this once on a new setup.
+
+### 6. Run the WhatsApp webhook (optional)
 ```bash
 python app.py
 ```
+This only starts the webhook stub used for WhatsApp integration; it is not the demo.
 
-### 6. Run the admin dashboard
+### 7. Run the admin dashboard (the demo)
 ```bash
 streamlit run app/dashboard/admin_dashboard.py
 ```
+This is the live demo of the system.
 
 ### 7. Load demo data (optional)
 ```bash

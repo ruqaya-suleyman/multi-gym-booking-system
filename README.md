@@ -2,6 +2,8 @@
 
 > A scalable **multi-tenant** gym management and booking system built with Python — automating bookings, attendance tracking, and member communication through Telegram and WhatsApp, with a professional real-time admin dashboard.
 
+**🌐 Live dashboard demo: https://multi-gym-booking-system-d5qbpnwoytcrs9yt4egvkw.streamlit.app/**
+
 ---
 
 ## 🚀 Key Concept
